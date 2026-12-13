@@ -1,0 +1,33 @@
+{
+  "checks": [
+    "Changing quality recalculates the price",
+    "Preset house 2 loads its prediction",
+    "Negative area blocks prediction and CSV",
+    "Original price is displayed separately",
+    "Search filters the additional fields",
+    "Optional missing numeric value is supported",
+    "All three sensitivity axes display a chart",
+    "Switching the model updates the displayed result",
+    "CSV contains seven model results and a header",
+    "Report and notebook links return HTTP 200",
+    "390px layout has no horizontal page overflow",
+    "Offline HTML calculates the same initial result",
+    "No uncaught JavaScript errors"
+  ],
+  "screenshots": [
+    "01_interface.png",
+    "03_results.png"
+  ],
+  "playwright": "1.66.0",
+  "baseline": {
+    "id": 1425,
+    "price": "145 743 $",
+    "quality": "5",
+    "area": "1344"
+  },
+  "changedQuality": {
+    "quality": 8,
+    "price": "157 068 $"
+  },
+  "status": "passed"
+}
