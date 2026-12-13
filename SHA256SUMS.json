@@ -9,7 +9,7 @@
   "Fedorina_DML_07.ipynb": "15bf2d2c4a3a921b4c20e76fa5810b658a3cee689d42ace0eb09043a4b10e4eb",
   "index.html": "9ce869528e57f73f5e97239a381712e6d3e7c8d048f43e2c32ff18e3e1980ff8",
   "predict.py": "9f96efc97496bc0080190f8a1d27be618275e545f264d8525268f584e43a9259",
-  "README.md": "6dc68ee850373d56ac5fd023709468fa0a6fb3ca3c16b851b03bb94527c22795",
+  "README.md": "ddf9f8c1c2a328bcfb631dc3483e7bb75197aac963fb7b6efac88a76497e9696",
   "requirements.txt": "78c7ae775b0bf53aa68dbacd6c394192724072d6b46e7607afa617e23181e7d1",
   "Федорина_Курсовая_Вариант_7.docx": "2213f306b90973b0dd0522776eb6e246354f1281f3ea96ec27506eba13e178d6",
   "Федорина_Курсовая_Вариант_7.pdf": "deb648189c930b6330a74c588a7926be5da4ae01999161eafdf04bdabe9fe1b6",
@@ -49,6 +49,6 @@
   "web/src/engine.js": "8b0d1420b64380bafa8f9a3b30ee63e9f9acf66bfc1f01a7d534e2b40aaeec2e",
   "web/src/index.html": "b149a12c3b740ee1e73851697ce280757e16c3a0e01c180586cc8020309f66b3",
   "web/src/style.css": "cb0cf08cfa0d5e1d5deb6ae02291e03891e596cf90f556cebacd038910fa434d",
-  ".github/scripts/prepare_pages.py": "e1cc630fc8256f936859fcd159f28d187d4007b662eba5119bce5244ae0f0a01",
-  ".github/workflows/real-estate-pages.yml": "2b88abe1afa4116fdecf3eaf9b5a7629ed8c52344d45b90a060d7393fcfb0f17"
+  ".github/scripts/prepare_pages.py": "0bde6a800763efe0461a6532a2cabdfb82fdbe49171384028aa83ce6bbe0198b",
+  ".github/workflows/real-estate-pages.yml": "3d4e66c0c2237bda410aaebd3bc7d18481d659406e274b34c87bb2a5e8db6fa4"
 }

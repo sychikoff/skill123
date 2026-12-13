@@ -94,4 +94,4 @@ node tests/test_web.cjs
 python -m http.server 8767 --bind 127.0.0.1 --directory web
 ```
 
-Затем откройте `http://127.0.0.1:8767`. Для GitHub Pages в репозитории подготовлен отдельный workflow `.github/workflows/real-estate-pages.yml`. В настройках Pages источником должен быть **GitHub Actions**. [Официальная инструкция GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+Затем откройте `http://127.0.0.1:8767`. Для GitHub Pages подготовлен workflow `.github/workflows/real-estate-pages.yml`. Он проверяет модели и учитывает выбранный источник публикации: при **GitHub Actions** публикует сайт самостоятельно; при публикации из ветки сайт собирает GitHub. Главная страница ведёт в `web/`, где находятся интерфейс, отчёт и выполненный блокнот. [Официальная инструкция GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).

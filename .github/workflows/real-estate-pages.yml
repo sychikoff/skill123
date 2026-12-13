@@ -47,10 +47,17 @@ jobs:
         run: python .github/scripts/prepare_pages.py
       - uses: actions/configure-pages@v5
         if: steps.pages.outputs.mode == 'workflow'
+      - name: Prepare the public site
+        if: steps.pages.outputs.mode == 'workflow'
+        run: |
+          mkdir -p _site/web
+          cp index.html _site/index.html
+          cp -R web/. _site/web/
+          touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v4
         if: steps.pages.outputs.mode == 'workflow'
         with:
-          path: web
+          path: _site
       - name: Deploy interface
         id: deployment
         if: steps.pages.outputs.mode == 'workflow'

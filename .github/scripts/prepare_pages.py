@@ -1,7 +1,6 @@
-"""Respect the repository's Pages mode and recover its interrupted publication."""
+"""Use the configured Pages mode without competing with branch-based builds."""
 import json
 import os
-import urllib.error
 import urllib.request
 
 base = 'https://api.github.com/repos/' + os.environ['GITHUB_REPOSITORY']
@@ -24,16 +23,5 @@ with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf8') as output:
     output.write('mode=' + mode + '\n')
 print('Configured Pages mode:', mode)
 
-# Only this previously interrupted deployment is targeted, never a new build.
-interrupted = '2aa4185e547319e67de6b54de77273c9bb2a6094'
-try:
-    request('/pages/deployments/' + interrupted + '/cancel', 'POST')
-    print('Previous interrupted deployment cancelled.')
-except urllib.error.HTTPError as error:
-    if error.code not in (400, 404, 409):
-        raise
-    print('Previous deployment no longer needs cancellation; HTTP', error.code)
-
 if mode == 'legacy':
-    request('/pages/builds', 'POST')
-    print('Requested a branch-based Pages rebuild; root index opens web/.')
+    print('GitHub publishes the configured branch automatically; root index opens web/.')
