@@ -1,0 +1,35 @@
+name: Report interface verification
+on:
+  push:
+    branches: [report-ui-check-20261213]
+    paths:
+      - '.github/workflows/report-ui-check.yml'
+      - 'tests/report_ui.cjs'
+permissions:
+  contents: write
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser testing dependencies
+        run: |
+          npm install --prefix "$RUNNER_TEMP/report-qa" playwright
+          "$RUNNER_TEMP/report-qa/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify the actual interface and capture screens
+        env:
+          NODE_PATH: ${{ runner.temp }}/report-qa/node_modules
+        run: node tests/report_ui.cjs
+      - name: Save actual report screenshots and verification evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add report-assets
+          git commit -m 'Save actual interface screenshots and verification evidence'
+          git push origin HEAD:report-ui-check-20261213
+
