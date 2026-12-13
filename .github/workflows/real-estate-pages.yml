@@ -40,10 +40,18 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Prepare the configured Pages publication mode
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python .github/scripts/prepare_pages.py
       - uses: actions/configure-pages@v5
+        if: steps.pages.outputs.mode == 'workflow'
       - uses: actions/upload-pages-artifact@v4
+        if: steps.pages.outputs.mode == 'workflow'
         with:
           path: web
       - name: Deploy interface
         id: deployment
-        uses: actions/deploy-pages@v4
+        if: steps.pages.outputs.mode == 'workflow'
+        uses: actions/deploy-pages@v5

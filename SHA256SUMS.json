@@ -49,5 +49,6 @@
   "web/src/engine.js": "8b0d1420b64380bafa8f9a3b30ee63e9f9acf66bfc1f01a7d534e2b40aaeec2e",
   "web/src/index.html": "b149a12c3b740ee1e73851697ce280757e16c3a0e01c180586cc8020309f66b3",
   "web/src/style.css": "cb0cf08cfa0d5e1d5deb6ae02291e03891e596cf90f556cebacd038910fa434d",
-  ".github/workflows/real-estate-pages.yml": "98e4c41188d542bc27d08fcace52d56d037ce1e436cfb51a9a10cb4cf24f8925"
+  ".github/scripts/prepare_pages.py": "e1cc630fc8256f936859fcd159f28d187d4007b662eba5119bce5244ae0f0a01",
+  ".github/workflows/real-estate-pages.yml": "2b88abe1afa4116fdecf3eaf9b5a7629ed8c52344d45b90a060d7393fcfb0f17"
 }
