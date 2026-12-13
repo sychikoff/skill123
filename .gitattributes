@@ -1,0 +1,2 @@
+# Preserve exact dataset and artifact bytes, including recorded SHA-256 values.
+* -text
